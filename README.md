@@ -1,0 +1,2 @@
+# FYP_Plant-Disease-Classification-Using-Deep-Learning-and-Streamlit-Based-Web-Application-
+This project develops a deep learning-based Plant Disease Classification Model and deploys it as a Streamlit web app for real-time use. Using a Kaggle dataset of healthy and diseased leaves, CNNs like ResNet and DenseNet with transfer learning achieve accurate detection, enabling farmers to identify diseases efficiently.
